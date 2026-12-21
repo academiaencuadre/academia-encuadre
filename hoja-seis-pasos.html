@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La hoja de los seis pasos — Academia Encuadre</title>
+  <meta name="robots" content="noindex">
+  <!-- Original de hoja-seis-pasos.pdf: si cambia este texto, hay que volver a imprimirlo a PDF en A4. -->
+  <link rel="stylesheet" href="tres-lecciones.css">
+  <style>
+    @page { size: A4; margin: 0; }
+    body { font-size: 10.5pt; line-height: 1.5; }
+    .hoja-a4 { max-width: 210mm; margin: 0 auto; padding: 14mm 16mm 10mm; }
+    h1 { color: var(--azul); font-size: 24pt; margin-bottom: 2mm; }
+    h2 { font-size: 14pt; margin: 7mm 0 1mm; }
+    .datos { display: flex; gap: 8mm; margin: 5mm 0 4mm; }
+    .datos span { flex: 1; border-bottom: 1px solid #6b7280; padding-bottom: 1mm; min-height: 8mm; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    th, td { border: 1px solid #8792a2; padding: 2mm 2.5mm; text-align: left; font-size: 10pt; }
+    thead th { background: var(--azul); color: #fff; }
+    tbody tr { height: 19mm; }
+    blockquote { margin-top: 1.5mm; background: #edf1f6; border-radius: 2mm; padding: 3.5mm 4.5mm; }
+    .cierre { margin-top: 5mm; font-weight: 600; }
+    .firma { margin-top: 5mm; color: var(--gris); font-size: 9pt; }
+    * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  </style>
+</head>
+<body>
+  <main class="hoja-a4">
+    <h1>Los seis pasos</h1>
+    <p>Abre un editor que no hayas usado y apunta dónde está cada uno.</p>
+    <p class="datos"><span>Programa:</span><span>Versión:</span></p>
+    <table>
+      <thead><tr><th scope="col">Paso</th><th scope="col">Dónde está</th><th scope="col">Cómo se llama aquí</th><th scope="col">¿Me he atascado?</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Importar</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Llevar a la línea de tiempo</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Cortar</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Aplicar un efecto</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Poner una transición</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Exportar</th><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+
+    <h2>Las normas para tu IA</h2>
+    <p>Cópialas y pégalas antes de preguntar.</p>
+    <blockquote>Sé completamente sincero conmigo. No intentes agradarme ni darme la razón. Si no sabes una respuesta, no te la inventes: dime que no lo sabes. Distingue lo que has comprobado de lo que supones.</blockquote>
+
+    <h2>La pregunta para tu IA</h2>
+    <p>Cambia lo que va entre corchetes.</p>
+    <blockquote>Vengo de [tu programa] y voy a usar [programa nuevo, versión]. ¿Qué puede hacer que el mío no haga? Explícame para qué sirve cada cosa, dime en qué menú está y enlaza la fuente. Si no estás seguro de algo, dilo.</blockquote>
+
+    <p class="cierre">Aun así puede equivocarse. Compruébalo siempre en el programa.</p>
+    <p class="firma">Juan José Martín · Academia Encuadre · academiaencuadre.com</p>
+  </main>
+</body>
+</html>
