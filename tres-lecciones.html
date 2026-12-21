@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tres lecciones gratis para cambiar de editor — Academia Encuadre</title>
+  <meta name="description" content="Si sabes montar en un programa, ya sabes qué buscar en cualquier otro. Tres lecciones gratuitas de unos tres minutos, en tu correo.">
+  <link rel="canonical" href="https://academiaencuadre.com/tres-lecciones.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://academiaencuadre.com/tres-lecciones.html">
+  <meta property="og:title" content="Si sabes montar en un programa, ya sabes qué buscar en cualquier otro">
+  <meta property="og:description" content="Tres lecciones gratuitas de unos tres minutos, en tu correo.">
+  <meta property="og:locale" content="es_ES">
+  <link rel="stylesheet" href="tres-lecciones.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="ancho"><a href="index.html" class="logo">Academia Encuadre</a></div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="ancho">
+        <div>
+          <h1>Si sabes montar en un programa, ya sabes qué buscar en cualquier otro</h1>
+          <p class="entradilla">Cambian los menús y los nombres. El recorrido del montaje básico, no. Te regalo tres lecciones para que lo aproveches cuando te toque cambiar de herramienta.</p>
+          <ol class="montaje" aria-label="Los seis pasos del montaje básico">
+            <li>Importar</li>
+            <li>Línea de tiempo</li>
+            <li>Cortar</li>
+            <li>Efecto</li>
+            <li>Transición</li>
+            <li>Exportar</li>
+          </ol>
+          <p class="pie-montaje">Los seis pasos que se repiten de un editor a otro. Las funciones avanzadas de cada programa hay que aprenderlas aparte.</p>
+        </div>
+
+        <!--
+          PARA ACTIVAR EL FORMULARIO: poner en action la dirección pública del formulario de Brevo,
+          comprobar que los nombres de los campos coinciden con los suyos, quitar el aviso
+          «sin-activar» y quitar «disabled» del botón. Nunca poner aquí una clave de API.
+        -->
+        <form class="formulario" id="lecciones" action="" method="post" accept-charset="UTF-8">
+          <h2>Recibe las tres lecciones</h2>
+          <p>Son gratis y duran unos tres minutos cada una.</p>
+
+          <label for="email">Tu correo</label>
+          <input type="email" id="email" name="EMAIL" required autocomplete="email" inputmode="email">
+
+          <label for="atasco">¿Dónde te atascas? <span>(opcional)</span></label>
+          <input type="text" id="atasco" name="ATASCO" maxlength="200" autocomplete="off">
+
+          <label class="casilla" for="comercial">
+            <input type="checkbox" id="comercial" name="COMERCIAL" value="1">
+            <span>Quiero recibir también consejos e información sobre mentorías y cursos de Academia Encuadre. Es opcional: sin marcarla recibes las lecciones igual.</span>
+          </label>
+
+          <!-- Campo trampa contra robots: las personas no lo ven y debe ir vacío. -->
+          <div class="trampa" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
+          <input type="hidden" name="locale" value="es">
+
+          <p class="sin-activar" id="sin-activar">El formulario todavía no está activo.</p>
+          <button type="submit" disabled aria-describedby="sin-activar">Quiero las tres lecciones</button>
+
+          <p class="legal">Juan José Martín (Academia Encuadre) usará tu correo para enviarte las lecciones y, solo si marcas la casilla, información comercial. Los envíos se gestionan con Brevo. Puedes darte de baja, acceder a tus datos o pedir que se borren cuando quieras. Más información en la <a href="privacidad.html">política de privacidad</a>.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="lecciones">
+      <div class="ancho">
+        <h2>Qué vas a ver en cada una</h2>
+        <ol>
+          <li>
+            <h3>1. Entra en un programa que no conoces</h3>
+            <p>Cómo encontrar los seis pasos con ayuda de tu IA, qué normas ponerle antes de preguntar y por qué hay que comprobar cada respuesta.</p>
+          </li>
+          <li>
+            <h3>2. Aprender, construir o dejarlo pasar</h3>
+            <p>Las tres preguntas que me hago cuando sale una herramienta nueva, para no perder el tiempo aprendiendo la que no necesito.</p>
+          </li>
+          <li>
+            <h3>3. Cómo hice Cine Studio y qué me falló</h3>
+            <p>Mi propio editor de vídeo, hecho con ayuda de la inteligencia artificial, y la pieza que tuve que cambiar porque no entendía mi voz.</p>
+          </li>
+        </ol>
+        <p class="hoja">Con la primera va una hoja para apuntar dónde está cada paso en tu programa nuevo. Antes te llegará un correo para confirmar que la dirección es tuya; las otras dos lecciones llegan en los días siguientes.</p>
+      </div>
+    </section>
+
+    <section class="quien">
+      <div class="ancho">
+        <img src="juanjose.jpg" alt="Juan José Martín" width="150" height="180">
+        <div>
+          <h2>Quién te las envía</h2>
+          <p>Soy Juan José Martín, técnico audiovisual con más de veinte años de oficio. He trabajado con satélite, microondas, fibra y streaming. Las máquinas han cambiado todas; el trabajo, mucho menos.</p>
+          <p>Academia Encuadre es mi proyecto de formación. Además de estas lecciones gratuitas, ofrezco cursos y mentorías de pago.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="ancho">© 2026 Academia Encuadre · <a href="privacidad.html">Política de privacidad</a> · <a href="mailto:academiaencuadre@gmail.com">academiaencuadre@gmail.com</a></div>
+  </footer>
+</body>
+</html>
