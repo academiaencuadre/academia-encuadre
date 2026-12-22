@@ -35,12 +35,8 @@
           <p class="pie-montaje">Los seis pasos que se repiten de un editor a otro. Las funciones avanzadas de cada programa hay que aprenderlas aparte.</p>
         </div>
 
-        <!--
-          PARA ACTIVAR EL FORMULARIO: poner en action la dirección pública del formulario de Brevo,
-          comprobar que los nombres de los campos coinciden con los suyos, quitar el aviso
-          «sin-activar» y quitar «disabled» del botón. Nunca poner aquí una clave de API.
-        -->
-        <form class="formulario" id="lecciones" action="" method="post" accept-charset="UTF-8">
+        <!-- Dirección pública del formulario de Brevo. Los nombres de los campos deben coincidir con los de allí. -->
+        <form class="formulario" id="lecciones" action="https://ddd11adc.sibforms.com/serve/MUIFALOFOrKYO9_6u5QuamqmH15_92yTibfmlXPQ5UA_sz_zmr1OXti2QsCen8-G5LKv5h1p7yEa4HggutQa9Mltsbp6z1uUi8ZtFdTkARh12taN6NWQTqC0SWfreM_DMmWWTI5_eI2ooXRhjDimBgtO5z-_q3Zc3CelppUYwEUJ7UrWg84m5U_eL2ROU9JqvYKo4x3CstVf_Zja8Q==" method="post" accept-charset="UTF-8">
           <h2>Recibe las tres lecciones</h2>
           <p>Son gratis y duran unos tres minutos cada una.</p>
 
@@ -58,9 +54,9 @@
           <!-- Campo trampa contra robots: las personas no lo ven y debe ir vacío. -->
           <div class="trampa" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
           <input type="hidden" name="locale" value="es">
+          <input type="hidden" name="html_type" value="simple">
 
-          <p class="sin-activar" id="sin-activar">El formulario todavía no está activo.</p>
-          <button type="submit" disabled aria-describedby="sin-activar">Quiero las tres lecciones</button>
+          <button type="submit">Quiero las tres lecciones</button>
 
           <p class="legal">Juan José Martín (Academia Encuadre) usará tu correo para enviarte las lecciones y, solo si marcas la casilla, información comercial. Los envíos se gestionan con Brevo. Puedes darte de baja, acceder a tus datos o pedir que se borren cuando quieras. Más información en la <a href="privacidad.html">política de privacidad</a>.</p>
         </form>
