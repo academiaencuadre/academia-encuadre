@@ -35,31 +35,52 @@
           <p class="pie-montaje">Los seis pasos que se repiten de un editor a otro. Las funciones avanzadas de cada programa hay que aprenderlas aparte.</p>
         </div>
 
-        <!-- Dirección pública del formulario de Brevo. Los nombres de los campos deben coincidir con los de allí. -->
-        <form class="formulario" id="lecciones" action="https://ddd11adc.sibforms.com/serve/MUIFALOFOrKYO9_6u5QuamqmH15_92yTibfmlXPQ5UA_sz_zmr1OXti2QsCen8-G5LKv5h1p7yEa4HggutQa9Mltsbp6z1uUi8ZtFdTkARh12taN6NWQTqC0SWfreM_DMmWWTI5_eI2ooXRhjDimBgtO5z-_q3Zc3CelppUYwEUJ7UrWg84m5U_eL2ROU9JqvYKo4x3CstVf_Zja8Q==" method="post" accept-charset="UTF-8">
+        <!--
+          Formulario de Brevo en su versión con JavaScript. Su script (main.js, al final de la página) busca
+          estos id, nombres y clases «sib-», «form__» y «entry__»: no cambiarlos.
+          Si el script no carga, el formulario se envía igual de la forma normal.
+        -->
+        <div class="formulario sib-form" id="lecciones">
           <h2>Recibe las tres lecciones</h2>
           <p>Son gratis y duran unos tres minutos cada una.</p>
 
-          <label for="email">Tu correo</label>
-          <input type="email" id="email" name="EMAIL" required autocomplete="email" inputmode="email">
+          <div id="sib-form-container" class="sib-form-container">
+            <div id="error-message" role="alert" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">No hemos podido completar el alta. Revisa el correo e inténtalo de nuevo.</span></div></div>
+            <div id="success-message" role="status" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Falta un paso: abre el mensaje que te hemos enviado y confirma tu dirección.</span></div></div>
 
-          <label for="atasco">¿Dónde te atascas? <span>(opcional)</span></label>
-          <input type="text" id="atasco" name="ATASCO" maxlength="200" autocomplete="off">
+            <div id="sib-container">
+              <form id="sib-form" action="https://ddd11adc.sibforms.com/serve/MUIFALOFOrKYO9_6u5QuamqmH15_92yTibfmlXPQ5UA_sz_zmr1OXti2QsCen8-G5LKv5h1p7yEa4HggutQa9Mltsbp6z1uUi8ZtFdTkARh12taN6NWQTqC0SWfreM_DMmWWTI5_eI2ooXRhjDimBgtO5z-_q3Zc3CelppUYwEUJ7UrWg84m5U_eL2ROU9JqvYKo4x3CstVf_Zja8Q==" method="post" accept-charset="UTF-8" data-type="subscription">
+                <div class="sib-input sib-form-block"><div class="form__entry entry_block">
+                  <label class="entry__label" for="EMAIL">Tu correo</label>
+                  <div class="entry__field"><input class="input" type="email" id="EMAIL" name="EMAIL" required data-required="true" autocomplete="email" inputmode="email"></div>
+                  <div id="sib-field-932a63727156b1f04f385f9d63c5db4e-3-error" class="entry__error entry__error--primary"></div>
+                </div></div>
 
-          <label class="casilla" for="comercial">
-            <input type="checkbox" id="comercial" name="COMERCIAL" value="1">
-            <span>Quiero recibir también consejos e información sobre mentorías y cursos de Academia Encuadre. Es opcional: sin marcarla recibes las lecciones igual.</span>
-          </label>
+                <div class="sib-input sib-form-block"><div class="form__entry entry_block">
+                  <label class="entry__label" for="ATASCO">¿Dónde te atascas? <span>(opcional)</span></label>
+                  <div class="entry__field"><input class="input" type="text" id="ATASCO" name="ATASCO" maxlength="200" autocomplete="off"></div>
+                  <div id="sib-field-932a63727156b1f04f385f9d63c5db4e-4-error" class="entry__error entry__error--primary"></div>
+                </div></div>
 
-          <!-- Campo trampa contra robots: las personas no lo ven y debe ir vacío. -->
-          <div class="trampa" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
-          <input type="hidden" name="locale" value="es">
-          <input type="hidden" name="html_type" value="simple">
+                <div class="sib-optin sib-form-block"><div class="form__entry entry_mcq">
+                  <label class="casilla" for="COMERCIAL">
+                    <input type="checkbox" id="COMERCIAL" name="COMERCIAL" value="1">
+                    <span>Quiero recibir también consejos e información sobre mentorías y cursos de Academia Encuadre. Es opcional: sin marcarla recibes las lecciones igual.</span>
+                  </label>
+                  <div id="sib-field-932a63727156b1f04f385f9d63c5db4e-5-error" class="entry__error entry__error--primary"></div>
+                </div></div>
 
-          <button type="submit">Quiero las tres lecciones</button>
+                <!-- Campo trampa contra robots: las personas no lo ven y debe ir vacío. -->
+                <div class="trampa" aria-hidden="true"><input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off"></div>
+                <input type="hidden" name="locale" value="es">
+
+                <button class="sib-form-block__button" type="submit" form="sib-form">Quiero las tres lecciones</button>
+              </form>
+            </div>
+          </div>
 
           <p class="legal">Juan José Martín (Academia Encuadre) usará tu correo para enviarte las lecciones y, solo si marcas la casilla, información comercial. Los envíos se gestionan con Brevo. Puedes darte de baja, acceder a tus datos o pedir que se borren cuando quieras. Más información en la <a href="privacidad.html">política de privacidad</a>.</p>
-        </form>
+        </div>
       </div>
     </section>
 
@@ -99,5 +120,18 @@
   <footer class="pie">
     <div class="ancho">© 2026 Academia Encuadre · <a href="privacidad.html">Política de privacidad</a> · <a href="mailto:academiaencuadre@gmail.com">academiaencuadre@gmail.com</a></div>
   </footer>
+
+  <!-- Textos que usa el script de Brevo -->
+  <script>
+    window.LOCALE = 'es';
+    window.REQUIRED_ERROR_MESSAGE = 'Este campo no puede quedarse vacío.';
+    window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = window.GENERIC_INVALID_MESSAGE = window.INVALID_NUMBER = 'Revisa este dato: el formato no es válido.';
+    window.INVALID_DATE = 'Introduce una fecha válida';
+    window.REQUIRED_CODE_ERROR_MESSAGE = 'Elige un código de país';
+    window.REQUIRED_MULTISELECT_MESSAGE = 'Selecciona al menos una opción';
+    window.translation = { common: { selectedList: '{quantity} lista seleccionada', selectedLists: '{quantity} listas seleccionadas', selectedOption: '{quantity} seleccionado', selectedOptions: '{quantity} seleccionados' } };
+    var AUTOHIDE = Boolean(0);
+  </script>
+  <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
 </body>
 </html>
