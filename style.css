@@ -53,6 +53,7 @@ h3 { font-size: 1.45rem; }
 .titular > * { pointer-events: auto; }
 h1 { max-width: 6em; font-size: clamp(2.9rem, 6.6vw, 5.8rem); line-height: .96; }
 .titular p { max-width: min(460px, 37vw); font-size: 1.15rem; }
+.titular .narrador { margin-top: -8px; color: #ffd257; }
 .acciones { display: flex; flex-wrap: wrap; gap: 12px 26px; align-items: center; }
 .planos { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; margin-top: 12px; }
 .planos button { min-height: 44px; padding: 0; background: none; border: 0; border-bottom: 3px solid rgba(255, 255, 255, .35); color: #fff; font: 600 1rem Archivo, Arial, sans-serif; cursor: pointer; }
