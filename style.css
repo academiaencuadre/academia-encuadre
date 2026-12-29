@@ -139,3 +139,31 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
   .quien li { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* Páginas interiores */
+.menu a[aria-current] { box-shadow: inset 0 -3px #ff2f40; }
+.entrada { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 0 clamp(24px, 4vw, 60px); align-items: center; padding: 0 max(var(--lado), calc((100vw - 1240px) / 2)); background: #f2ae2b; }
+.entrada > div { display: grid; gap: 22px; justify-items: start; padding: clamp(44px, 6vw, 84px) 0; }
+.entrada h1 { font-size: clamp(2.7rem, 5.6vw, 4.8rem); }
+.entrada p { max-width: 32em; font-size: 1.15rem; }
+.entrada > svg { align-self: end; width: 100%; }
+.tarifas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 60px); margin-top: 48px; }
+.tarifas > div { display: grid; gap: 14px; align-content: start; }
+.tarifas li { padding: 9px 0; border-top: 1px solid #c9c9c9; }
+.tarifas .precio span { font-size: 1.05rem; font-weight: 600; }
+.encaje { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px clamp(32px, 6vw, 90px); background: var(--niebla); }
+.encaje h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 22px; }
+.encaje li { padding: 12px 0; border-top: 1px solid #b9b9b9; }
+.solicitud { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 36px clamp(32px, 6vw, 90px); background: var(--tinta); color: #fff; }
+.solicitud > div { display: grid; gap: 18px; align-content: start; justify-items: start; }
+form { display: grid; gap: 22px; }
+label { display: grid; gap: 8px; font-weight: 600; }
+input, select, textarea { width: 100%; min-height: 50px; padding: 12px 14px; border: 0; border-radius: 0; background: #fff; color: var(--tinta); font: 400 1rem/1.5 Archivo, Arial, sans-serif; }
+textarea { min-height: 130px; resize: vertical; }
+form .boton { border: 0; font: 700 1.05rem Archivo, Arial, sans-serif; cursor: pointer; }
+form p { font-size: .95rem; }
+@media (max-width: 900px) {
+  .entrada, .tarifas, .encaje, .solicitud { grid-template-columns: minmax(0, 1fr); }
+  .entrada > div { padding-bottom: 12px; }
+  .entrada > svg { max-width: 560px; margin: 0 auto; }
+}
