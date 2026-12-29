@@ -39,7 +39,8 @@ h3 { font-size: 1.45rem; }
 /* Primera pantalla */
 .portada { position: relative; overflow: hidden; height: min(820px, calc(100svh - 64px)); min-height: 600px; background: linear-gradient(#686a6a, #7b7b7b 45%, #737373); color: #fff; }
 .toma { position: absolute; bottom: 0; right: max(3vw, calc((100vw - 1320px) / 2)); height: 100%; aspect-ratio: 768 / 1100; }
-.toma img { width: 100%; height: 100%; object-fit: cover; object-position: top; -webkit-mask: linear-gradient(90deg, transparent, #000 9%, #000 93%, transparent); mask: linear-gradient(90deg, transparent, #000 9%, #000 93%, transparent); }
+.perfil { position: absolute; top: 0; left: -72%; width: 100%; height: 100%; max-width: none; }
+.toma img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: top; -webkit-mask: linear-gradient(90deg, transparent, #000 9%, #000 93%, transparent); mask: linear-gradient(90deg, transparent, #000 9%, #000 93%, transparent); }
 .cuadro { position: absolute; left: 13%; top: 3%; width: 71%; height: 56%; box-shadow: 0 0 0 200vmax rgba(14, 15, 17, .58); transition: left .55s, top .55s, width .55s, height .55s; transition-timing-function: cubic-bezier(.3, .8, .3, 1); }
 .toma[data-plano="medio"] .cuadro { left: 4%; top: 2.5%; width: 93%; height: 94%; }
 .toma[data-plano="detalle"] .cuadro { left: 27%; top: 21%; width: 42%; height: 14%; }
@@ -127,7 +128,8 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
 @media (max-width: 720px) {
   .portada { height: auto; min-height: 0; }
   .titular { width: auto; height: auto; margin: 0; padding: 36px var(--lado) 0; gap: 18px; }
-  .toma { position: relative; right: auto; height: auto; width: min(86vw, 440px); margin: 20px auto 0; }
+  .toma { position: relative; right: auto; height: auto; width: min(86vw, 440px); margin: 20px -6vw 0 auto; }
+  .perfil { left: -56%; }
   .titular .planos { margin-top: 6px; }
   .niveles h3 { font-size: 1.12rem; }
   .quien li { grid-template-columns: minmax(0, 1fr); }
