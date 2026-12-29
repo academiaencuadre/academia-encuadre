@@ -1,26 +1,26 @@
-// Navbar scroll effect
-const navbar = document.querySelector('.navbar');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 50) {
-    navbar.style.background = 'rgba(13,13,13,0.98)';
-  } else {
-    navbar.style.background = 'rgba(13,13,13,0.95)';
-  }
+// Menú en móvil
+const botonMenu = document.querySelector('.boton-menu');
+const menu = document.querySelector('.menu');
+
+function abrirMenu(abierto) {
+  menu.classList.toggle('abierto', abierto);
+  botonMenu.setAttribute('aria-expanded', String(abierto));
+  botonMenu.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+}
+const menuAbierto = () => botonMenu.getAttribute('aria-expanded') === 'true';
+
+botonMenu.addEventListener('click', () => abrirMenu(!menuAbierto()));
+menu.addEventListener('click', (e) => { if (e.target.closest('a')) abrirMenu(false); });
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && menuAbierto()) { abrirMenu(false); botonMenu.focus(); }
 });
 
-// Smooth reveal on scroll
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-    }
-  });
-}, { threshold: 0.1 });
-
-document.querySelectorAll('.curso-card, .testimonio, .step, .sobre-inner').forEach(el => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(20px)';
-  el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-  observer.observe(el);
-});
+// Tres encuadres de la misma foto
+const toma = document.querySelector('.toma');
+const texto = document.querySelector('#plano-texto');
+const botones = document.querySelectorAll('.planos button');
+botones.forEach((boton) => boton.addEventListener('click', () => {
+  toma.dataset.plano = boton.dataset.plano;
+  texto.textContent = boton.dataset.texto;
+  botones.forEach((b) => b.setAttribute('aria-pressed', String(b === boton)));
+}));
