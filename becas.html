@@ -1,136 +1,86 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-KC6X8GMB');</script>
-<!-- End Google Tag Manager -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Becas — Academia Encuadre</title>
+  <link rel="canonical" href="https://academiaencuadre.com/becas.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: "Inter", sans-serif; background: #f8fafc; color: #1a1a1a; }
-    .navbar { background: #1d3557; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
-    .logo { color: white; font-weight: 800; font-size: 1.1rem; text-decoration: none; }
-    .logo span { color: #e63946; }
-    .btn-back { color: #94a3b8; font-size: 0.85rem; text-decoration: none; }
-    .hero { background: #1d3557; color: white; padding: 4rem 2rem; text-align: center; }
-    .badge { display: inline-block; background: #e63946; color: white; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.3rem 0.9rem; border-radius: 999px; margin-bottom: 1.2rem; }
-    .hero h1 { font-family: "Playfair Display", serif; font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 1rem; }
-    .hero p { color: #94a3b8; max-width: 580px; margin: 0 auto; font-size: 1rem; line-height: 1.7; }
-    .container { max-width: 720px; margin: 0 auto; padding: 4rem 2rem; }
-    .plazas { background: #e63946; color: white; text-align: center; padding: 0.8rem; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.05em; }
-    .incluye-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; margin-bottom: 2.5rem; }
-    @media(max-width:640px){ .incluye-grid { grid-template-columns: 1fr; } }
-    .incluye-item { background: white; border-radius: 12px; padding: 1.5rem; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-    .incluye-icon { font-size: 2rem; margin-bottom: 0.6rem; }
-    .incluye-titulo { font-weight: 700; color: #1d3557; margin-bottom: 0.3rem; font-size: 0.95rem; }
-    .incluye-desc { color: #64748b; font-size: 0.82rem; line-height: 1.5; }
-    .form-section { background: white; border-radius: 16px; padding: 2.5rem; box-shadow: 0 2px 20px rgba(0,0,0,0.07); }
-    .form-section h3 { font-size: 1.2rem; font-weight: 700; color: #1d3557; margin-bottom: 0.4rem; }
-    .form-desc { color: #64748b; font-size: 0.88rem; margin-bottom: 1.5rem; line-height: 1.6; }
-    .form-group { margin-bottom: 1.2rem; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    @media(max-width:640px){ .form-row { grid-template-columns: 1fr; } }
-    label { display: block; font-size: 0.85rem; font-weight: 600; color: #374151; margin-bottom: 0.4rem; }
-    input, textarea { width: 100%; padding: 0.75rem 1rem; border: 1.5px solid #e2e8f0; border-radius: 8px; font-size: 0.9rem; font-family: inherit; color: #1a1a1a; outline: none; }
-    input:focus, textarea:focus { border-color: #1d3557; }
-    textarea { resize: vertical; min-height: 120px; }
-    .btn-submit { width: 100%; background: #e63946; color: white; border: none; padding: 1rem; border-radius: 8px; font-size: 1rem; font-weight: 700; cursor: pointer; margin-top: 0.5rem; }
-    .btn-submit:hover { background: #c1121f; }
-    .privacidad { font-size: 0.75rem; color: #94a3b8; text-align: center; margin-top: 0.8rem; }
-    footer { text-align: center; padding: 2rem; color: #94a3b8; font-size: 0.8rem; }
-  </style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261229c">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KC6X8GMB"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-  <nav class="navbar">
-    <a href="index.html" class="logo">Academia <span>Encuadre</span></a>
-    <a href="index.html" class="btn-back">← Volver</a>
-  </nav>
+  <header class="cabecera">
+    <a class="marca" href="index.html"><svg viewBox="0 0 30 24" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="3" d="M2 8V2h7M21 2h7v6M28 16v6h-7M9 22H2v-6"/><circle cx="15" cy="12" r="4" fill="#ff2f40"/></svg>Academia Encuadre</a>
+    <button type="button" class="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="index.html#cursos">Cursos</a>
+      <a href="lecciones-video.html">Vídeos</a>
+      <a href="mentoria.html">Mentoría</a>
+      <a href="becas.html" aria-current="page">Becas</a>
+      <a href="index.html#articulos">Blog</a>
+      <a href="cv.html">Quién soy</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </header>
 
-  <div class="plazas">🔴 Solo 5 becas disponibles — España y Latinoamérica</div>
-
-  <div class="hero">
-    <span class="badge">Talento sin límites</span>
-    <h1>Becas Academia Encuadre</h1>
-    <p>Si tienes pasión por el audiovisual, ganas de aprender y no tienes recursos económicos, esta beca existe para ti. Porque el talento no debería tener barreras.</p>
-  </div>
-
-  <div class="container">
-
-    <div class="incluye-grid">
-      <div class="incluye-item">
-        <div class="incluye-icon">🎓</div>
-        <div class="incluye-titulo">3 cursos completos</div>
-        <div class="incluye-desc">Acceso total a todos los cursos de Academia Encuadre</div>
+  <main>
+    <section class="entrada beca">
+      <div>
+        <p class="aviso">Solo 5 becas disponibles — España y Latinoamérica</p>
+        <p class="lema">Talento sin límites</p>
+        <h1>Becas Academia Encuadre</h1>
+        <p>Si tienes pasión por el audiovisual, ganas de aprender y no tienes recursos económicos, esta beca existe para ti. Porque el talento no debería tener barreras.</p>
       </div>
-      <div class="incluye-item">
-        <div class="incluye-icon">🎯</div>
-        <div class="incluye-titulo">Mentoría inicial</div>
-        <div class="incluye-desc">Sesión personalizada para arrancar en la dirección correcta</div>
-      </div>
-      <div class="incluye-item">
-        <div class="incluye-icon">📅</div>
-        <div class="incluye-titulo">Seguimiento a los 15 días</div>
-        <div class="incluye-desc">Segunda sesión para revisar tu progreso y resolver dudas</div>
-      </div>
-    </div>
+      <svg viewBox="0 0 900 640" role="img" aria-label="Una persona joven graba con el móvil ante una barrera levantada"><circle cx="560" cy="330" r="250" fill="#ffd257"/><path fill="#1f7d77" d="M0 560c180-60 330-50 480-20 160 32 290 20 420-20v120H0z"/><path fill="#17181a" d="M756 440h62v200h-62z"/><path fill="#3a3c40" d="M756 440h20v200h-20z"/><g transform="translate(0 150) rotate(75 787 330)"><path fill="#fff" d="M360 312h450v36H360z"/><path fill="#cf1f2e" d="M360 312h70l-24 36h-70zM490 312h70l-24 36h-70zM620 312h70l-24 36h-70z"/></g><circle cx="787" cy="480" r="22" fill="#cf1f2e"/><g transform="translate(486 70) scale(-.62 .62)"><path fill="#cf1f2e" d="M352 560C300 610 262 700 250 820c-8 90-8 190-6 280h412c4-130 2-260-20-370-16-90-60-150-150-190z"/><path fill="#a91522" d="M430 640c60 60 90 200 92 460h-26c-4-240-30-370-90-440z"/><path fill="#ffffff" d="M352 560c-14 14-26 30-36 46l40 24c50-20 100-46 134-88l-14-34z"/><path fill="#d98a58" d="M306 176c-18 34-24 66-22 100-6 14-4 24-6 34-10 24-26 42-34 60-2 12 12 16 26 18-6 10-6 18 0 26-6 8-4 16 2 22-10 24-8 60 18 74l80 20 6 40 104-40V200z"/><path fill="#b9683a" d="M420 300c22-8 38 8 34 32-4 22-16 36-30 32z"/><path fill="#3b2416" d="M304 184c-14-30 4-62 34-70 16-30 58-38 84-22 30-14 66 0 78 26 32 4 54 34 48 64 24 18 30 52 14 76 18 24 14 56-6 74 8 30-8 58-34 66-4 26-30 42-54 36-20 10-36 4-44-8 18-22 26-44 28-70 10-30 2-62-28-64-22-2-26 20-28 40l-14-2c2-40-6-72-28-92-18-16-38-30-50-54z"/><path fill="#3b2416" d="M286 270c10-8 24-10 38-4l-2 8c-12-4-24-2-34 4z"/><circle cx="318" cy="352" r="24" fill="#d4583a" fill-opacity=".55"/><ellipse cx="306" cy="298" rx="7" ry="10" fill="#17181a"/><path fill="none" stroke="#7a2f1e" stroke-width="7" stroke-linecap="round" d="M274 420c14 8 28 6 40-2"/></g><path fill="none" stroke="#a91522" stroke-width="62" stroke-linecap="round" d="M250 520C330 570 400 540 452 440"/><path fill="none" stroke="#cf1f2e" stroke-width="50" stroke-linecap="round" d="M250 516C330 566 400 536 450 438"/><circle cx="462" cy="410" r="30" fill="#d98a58"/><g transform="rotate(8 500 340)"><rect x="470" y="262" width="26" height="152" rx="8" fill="#17181a"/><circle cx="500" cy="288" r="9" fill="#3a3c40"/></g><path fill="none" stroke="#fff" stroke-width="7" d="M560 280v-34h34M680 246h34v34M714 400v34h-34M594 434h-34v-34"/><circle cx="637" cy="340" r="9" fill="#ff2f40"/></svg>
+    </section>
 
-    <div class="form-section">
-      <h3>Solicitar la beca</h3>
-      <p class="form-desc">Rellena el formulario con honestidad. No buscamos historias perfectas, buscamos personas reales con ganas reales. Tu situación personal es confidencial — solo la leerá Juan José.</p>
+    <section class="banda incluye">
+      <div>
+        <svg viewBox="0 0 400 220" aria-hidden="true"><path fill="#e9e9e9" d="M0 0h400v220H0z"/><rect x="60" y="34" width="210" height="130" fill="#cf1f2e"/><rect x="95" y="52" width="210" height="130" fill="#f2ae2b"/><rect x="130" y="70" width="210" height="130" fill="#17181a"/><path fill="#fff" d="M214 108v54l48-27z"/></svg>
+        <h2>3 cursos completos</h2>
+        <p>Acceso total a todos los cursos de Academia Encuadre</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 400 220" aria-hidden="true"><path fill="#e9e9e9" d="M0 0h400v220H0z"/><path fill="#1f6f8b" d="M50 36h190v104H130l-34 34v-34H50z"/><path fill="#f2ae2b" d="M190 84h160v88h-40v30l-32-30h-88z"/><path stroke="#fff" stroke-width="8" d="M76 68h130M76 98h84"/><path stroke="#17181a" stroke-width="8" d="M214 116h108M214 142h70"/></svg>
+        <h2>Mentoría inicial</h2>
+        <p>Sesión personalizada para arrancar en la dirección correcta</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 400 220" aria-hidden="true"><path fill="#e9e9e9" d="M0 0h400v220H0z"/><rect x="110" y="36" width="180" height="160" fill="#fff"/><path fill="#cf1f2e" d="M110 36h180v42H110z"/><path stroke="#17181a" stroke-width="10" stroke-linecap="round" d="M150 24v26M250 24v26"/><text x="200" y="164" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="76" fill="#17181a">15</text></svg>
+        <h2>Seguimiento a los 15 días</h2>
+        <p>Segunda sesión para revisar tu progreso y resolver dudas</p>
+      </div>
+    </section>
 
+    <section class="banda solicitud" id="solicitud">
+      <div>
+        <h2>Solicitar la beca</h2>
+        <p>Rellena el formulario con honestidad. No buscamos historias perfectas, buscamos personas reales con ganas reales. Tu situación personal es confidencial — solo la leerá Juan José.</p>
+      </div>
       <form action="https://formspree.io/f/xgojgrgo" method="POST">
         <input type="hidden" name="_subject" value="Solicitud de Beca — Academia Encuadre">
         <input type="hidden" name="tipo" value="BECA">
-
-        <div class="form-row">
-          <div class="form-group">
-            <label>Nombre completo *</label>
-            <input type="text" name="nombre" required placeholder="Tu nombre">
-          </div>
-          <div class="form-group">
-            <label>País *</label>
-            <input type="text" name="pais" required placeholder="España / México / ...">
-          </div>
+        <div class="dos">
+          <label for="nombre">Nombre completo *<input id="nombre" type="text" name="nombre" placeholder="Tu nombre" autocomplete="name" required></label>
+          <label for="pais">País *<input id="pais" type="text" name="pais" placeholder="España / México / ..." autocomplete="country-name" required></label>
         </div>
-
-        <div class="form-group">
-          <label>Email de contacto *</label>
-          <input type="email" name="email" required placeholder="tu@email.com">
-        </div>
-
-        <div class="form-group">
-          <label>Enlace a tu vídeo de motivación en YouTube *</label>
-          <input type="url" name="video_motivacion" required placeholder="https://youtu.be/...">
-        </div>
-
-        <div class="form-group">
-          <label>Enlace a un trabajo audiovisual tuyo *</label>
-          <input type="url" name="trabajo_audiovisual" required placeholder="https://youtu.be/... o enlace a tu trabajo">
-        </div>
-
-        <div class="form-group">
-          <label>Tu situación personal (confidencial — solo lo leerá Juan José) *</label>
-          <textarea name="situacion_personal" required placeholder="Cuéntame tu situación con honestidad. Por qué necesitas esta beca y qué harías con ella."></textarea>
-        </div>
-
-        <button type="submit" class="btn-submit">Enviar solicitud</button>
-        <p class="privacidad">🔒 Tu situación personal es estrictamente confidencial y no se publicará en ningún lugar</p>
+        <label for="email">Email de contacto *<input id="email" type="email" name="email" placeholder="tu@email.com" autocomplete="email" required></label>
+        <label for="video_motivacion">Enlace a tu vídeo de motivación en YouTube *<input id="video_motivacion" type="url" name="video_motivacion" placeholder="https://youtu.be/..." required></label>
+        <label for="trabajo_audiovisual">Enlace a un trabajo audiovisual tuyo *<input id="trabajo_audiovisual" type="url" name="trabajo_audiovisual" placeholder="https://youtu.be/... o enlace a tu trabajo" required></label>
+        <label for="situacion_personal">Tu situación personal (confidencial — solo lo leerá Juan José) *<textarea id="situacion_personal" name="situacion_personal" placeholder="Cuéntame tu situación con honestidad. Por qué necesitas esta beca y qué harías con ella." required></textarea></label>
+        <button class="boton" type="submit">Enviar solicitud</button>
+        <p>Tu situación personal es estrictamente confidencial y no se publicará en ningún lugar</p>
       </form>
-    </div>
+    </section>
+  </main>
 
-  </div>
-  <footer>© Academia Encuadre — academiaencuadre.com</footer>
+  <footer>
+    <span>© 2026 Academia Encuadre</span>
+    <a href="privacidad.html">Política de privacidad</a>
+  </footer>
+  <script src="script.js?v=20261229"></script>
 </body>
 </html>
